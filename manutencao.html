@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -26,6 +25,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://www.autsistem.com.br/manutencao.html" />
     <meta property="og:locale" content="pt_BR" />
+    <meta property="og:image" content="https://www.autsistem.com.br/og-image-manutencao.jpg" />
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -34,26 +34,15 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "LocalBusiness",
-      "name": "AUTSISTEM",
-      "url": "https://www.autsistem.com.br/",
-      "logo": "https://www.autsistem.com.br/logo.png",
-      "description": "Especialistas em reparos elétricos industriais, automação industrial, retrofit de painéis e manutenção de chillers. Soluções completas em engenharia elétrica.",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Curitiba",
-        "addressRegion": "PR",
-        "addressCountry": "BR"
+      "@type": "Service",
+      "serviceType": "Manutenção Industrial",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "AUTSISTEM",
+        "url": "https://www.autsistem.com.br"
       },
       "areaServed": ["Curitiba", "Região Metropolitana de Curitiba", "Paraná"],
-      "telephone": "+55-41-99978-1985",
-      "email": "contato@autsistem.com.br",
-      "openingHours": "Mo-Fr 08:00-18:00",
-      "priceRange": "$$",
-      "sameAs": [
-        "https://www.linkedin.com/company/autsistem",
-        "https://www.instagram.com/autsistem"
-      ],
+      "description": "Especialistas em reparos elétricos industriais, automação industrial, retrofit de painéis e desenvolvimento de projetos dedicados, incluindo diagnóstico de chillers. Soluções completas em engenharia elétrica.",
       "hasOfferCatalog": {
         "@type": "OfferCatalog",
         "name": "Serviços de Manutenção Industrial",
@@ -61,25 +50,77 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
           {
             "@type": "Service",
             "name": "Reparos Elétricos Industriais",
-            "description": "Diagnóstico e reparo de componentes elétricos, painéis de comando e sistemas de potência."
+            "description": "Diagnóstico e reparo de componentes elétricos, painéis de comando e sistemas de potência: drives, CLPs, fontes, soft starters e placas eletrônicas."
           },
           {
             "@type": "Service",
             "name": "Automação Industrial",
-            "description": "Projeto, programação e manutenção de CLPs, IHMs e sistemas supervisórios."
+            "description": "Projeto, programação e manutenção de CLPs (Siemens, Rockwell, Schneider), IHMs e sistemas supervisórios, controle de processos, redes industriais e robótica colaborativa."
           },
           {
             "@type": "Service",
             "name": "Retrofit de Painéis Elétricos",
-            "description": "Modernização de painéis antigos com novas tecnologias, aumentando eficiência e segurança."
+            "description": "Modernização de painéis antigos com novas tecnologias, aumentando eficiência e segurança, e reduzindo paradas não programadas."
           },
           {
             "@type": "Service",
-            "name": "Desenvolvimento Projeto",
-            "description": "Serviços especializados em Desenvolvimento Projeto."
+            "name": "Desenvolvimento de Projetos Dedicados",
+            "description": "Projetos de engenharia sob medida para a indústria, incluindo sistemas de logística autônoma e diagnóstico (overview) de chillers industriais."
           }
         ]
       }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.autsistem.com.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Manutenção", "item": "https://www.autsistem.com.br/manutencao.html" }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Qual é a região de atendimento para manutenção e serviços?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atendemos presencialmente em Curitiba e toda a Região Metropolitana. Para projetos de automação e desenvolvimento de software dedicado, atendemos demandas em todo o Brasil."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês emitem laudo técnico e garantia dos serviços prestados?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Todos os serviços de reparo, retrofit e manutenção acompanham garantia técnica e relatório descritivo com o diagnóstico das ações realizadas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Como funciona o atendimento emergencial para paradas de fábrica?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Possuímos suporte prioritário para diagnóstico rápido e reestabelecimento de sistemas críticos como CLPs, drives e painéis de comando industriais."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Quais marcas e fabricantes de CLPs e drives vocês atendem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Trabalhamos com os principais fabricantes do mercado industrial, como Siemens, Rockwell Automation (Allen-Bradley), Schneider Electric, WEG, Delta, entre outros."
+          }
+        }
+      ]
     }
     </script>
 
@@ -101,7 +142,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             overflow-x: hidden;
         }
 
-        /* --- HEADER --- */
         header {
             background: var(--dark);
             padding: 25px 0;
@@ -127,7 +167,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             text-decoration: none;
         }
 
-        /* Nav Links */
         nav a {
             color: #fff;
             text-decoration: none;
@@ -141,7 +180,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         nav a:hover { color: var(--accent); }
         .btn-home-nav { background: var(--accent); color: var(--dark) !important; padding: 8px 15px; border-radius: 4px; }
 
-        /* Mobile Icon */
         .mobile-menu-icon {
             display: none;
             flex-direction: column;
@@ -160,7 +198,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             transition: 0.3s;
         }
 
-        /* --- HERO --- */
         .hero {
             background: var(--dark);
             color: #fff;
@@ -178,7 +215,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .hero h1 span { color: var(--accent); }
         .hero p { font-size: 0.88rem; max-width: 700px; margin: 25px 0; opacity: 0.8; }
 
-        /* --- GRID --- */
         .main-grid {
             width: 90%; max-width: 1200px;
             margin: 80px auto;
@@ -187,7 +223,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             gap: 60px;
         }
 
-        /* --- ACCORDION --- */
         .accordion-item { border-bottom: 1px solid var(--border); margin-bottom: 10px; }
         .accordion-header {
             padding: 25px 0;
@@ -212,7 +247,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
         .accordion-content p { margin: 10px 0; padding-left: 15px; border-left: 2px solid var(--accent); }
 
-        /* --- IMAGE BOX --- */
         .image-box { position: sticky; top: 150px; text-align: center; }
         .image-box img {
             width: 100%;
@@ -221,7 +255,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             border-radius: 8px;
         }
 
-        /* --- CASES --- */
         .cases-section { width: 90%; max-width: 1200px; margin: 100px auto; }
         .cases-section h2 { font-family: 'Oswald', sans-serif; font-size: 2rem; text-align: center; margin-bottom: 40px; text-transform: uppercase; }
         .cases-grid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 15px; }
@@ -232,7 +265,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
         .case-item:hover img { transform: scale(1.2); filter: none; }
 
-        /* --- FEATURES --- */
         .features-grid {
             width: 90%; max-width: 1200px;
             margin: 100px auto;
@@ -245,6 +277,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .feature-box h3 { font-family: 'Oswald', sans-serif; font-size: 1.2rem; margin-bottom: 15px; }
         .feature-box p { font-size: 0.8rem; color: #666; }
 
+        /* ESTILOS DA SEÇÃO DE FAQ */
+        .faq-section {
+            width: 90%;
+            max-width: 1200px;
+            margin: 100px auto;
+        }
+        .faq-section h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 10px;
+        }
+        .faq-header {
+            padding: 20px 0;
+            cursor: pointer;
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+        .faq-header:hover { color: var(--accent); }
+        .faq-header::after { content: '+'; color: var(--accent); font-size: 1.5rem; }
+        .faq-header.active::after { content: '−'; }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            font-size: 0.85rem;
+            color: #666;
+        }
+        .faq-content p {
+            margin: 10px 0 20px 0;
+            padding-left: 15px;
+            border-left: 2px solid var(--accent);
+        }
+
         .whatsapp-btn {
             position: fixed; bottom: 30px; right: 30px;
             background: #25D366; width: 60px; height: 60px; border-radius: 50%;
@@ -255,7 +331,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         footer { background: var(--dark); color: #555; padding: 60px 0; text-align: center; font-size: 0.64rem; text-transform: uppercase; }
 
-        /* --- RESPONSIVIDADE CORRIGIDA (IGUAL AO INDEX) --- */
         @media (max-width: 1024px) {
             .mobile-menu-icon { display: flex; }
             nav {
@@ -296,7 +371,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container">
             <a href="index.html" class="logo">AUTSISTEM</a>
             
-            <button class="mobile-menu-icon" id="mobile-btn">
+            <button class="mobile-menu-icon" id="mobile-btn" aria-label="Abrir Menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -307,6 +382,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <a href="industria.html">Indústria 4.0</a>
                 <a href="compras.html">Compras Fácil</a>
                 <a href="manutencao.html" style="color: var(--accent);">Manutenção</a>
+                <a href="index.html#contato">Contato</a>
             </nav>
         </div>
     </header>
@@ -362,18 +438,18 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
     <section class="cases-section">
         <h2>Nossos Cases</h2>
         <div class="cases-grid">
-            <div class="case-item"><img src="img/man01.png" alt="Case 1"></div>
-            <div class="case-item"><img src="img/man02.png" alt="Case 2"></div>
-            <div class="case-item"><img src="img/man03.png" alt="Case 3"></div>
-            <div class="case-item"><img src="img/automacao-industrial.png" alt="Case 4"></div>
-            <div class="case-item"><img src="img/man04.png" alt="Case 5"></div>
-            <div class="case-item"><img src="img/man05.png" alt="Case 6"></div>
-            <div class="case-item"><img src="img/man06.png" alt="Case 7"></div>
-            <div class="case-item"><img src="img/man07.png" alt="Case 8"></div>
-            <div class="case-item"><img src="img/man08.png" alt="Case 9"></div>
-            <div class="case-item"><img src="img/automacao-industrial.png" alt="Case 10"></div>
-            <div class="case-item"><img src="img/chiller.png" alt="Case 11"></div>
-            <div class="case-item"><img src="img/maquina-industrial.jpg" alt="Case 12"></div>
+            <div class="case-item"><img src="img/man01.png" alt="Manutenção de máquina industrial em campo"></div>
+            <div class="case-item"><img src="img/man02.png" alt="Reparo de painel elétrico industrial"></div>
+            <div class="case-item"><img src="img/man03.png" alt="Diagnóstico técnico de equipamento industrial"></div>
+            <div class="case-item"><img src="img/automacao-industrial.png" alt="Automação industrial com CLP e IHM"></div>
+            <div class="case-item"><img src="img/man04.png" alt="Retrofit de quadro elétrico industrial"></div>
+            <div class="case-item"><img src="img/man05.png" alt="Manutenção preventiva em máquina industrial"></div>
+            <div class="case-item"><img src="img/man06.png" alt="Reparo de drive e inversor de frequência"></div>
+            <div class="case-item"><img src="img/man07.png" alt="Montagem de painel elétrico industrial"></div>
+            <div class="case-item"><img src="img/man08.png" alt="Manutenção corretiva de equipamento industrial"></div>
+            <div class="case-item"><img src="img/automacao-industrial.png" alt="Programação de sistema automatizado industrial"></div>
+            <div class="case-item"><img src="img/chiller.png" alt="Diagnóstico e overview de chiller industrial"></div>
+            <div class="case-item"><img src="img/maquina-industrial.jpg" alt="Máquina industrial em manutenção"></div>
         </div>
     </section>
 
@@ -396,16 +472,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </section>
 
+    <!-- SEÇÃO DE PERGUNTAS FREQUENTES (FAQ) -->
+    <section class="faq-section">
+        <h2>Perguntas Frequentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-header">Qual é a região de atendimento para manutenção e serviços?</div>
+                <div class="faq-content">
+                    <p>Atendemos presencialmente em Curitiba e toda a Região Metropolitana. Para projetos de automação e desenvolvimento de software dedicado, atendemos demandas em todo o Brasil.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Vocês emitem laudo técnico e garantia dos serviços prestados?</div>
+                <div class="faq-content">
+                    <p>Sim. Todos os serviços de reparo, retrofit e manutenção acompanham garantia técnica e relatório descritivo com o diagnóstico das ações realizadas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Como funciona o atendimento emergencial para paradas de fábrica?</div>
+                <div class="faq-content">
+                    <p>Possuímos suporte prioritário para diagnóstico rápido e reestabelecimento de sistemas críticos como CLPs, drives e painéis de comando industriais.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Quais marcas e fabricantes de CLPs e drives vocês atendem?</div>
+                <div class="faq-content">
+                    <p>Trabalhamos com os principais fabricantes do mercado industrial, como Siemens, Rockwell Automation (Allen-Bradley), Schneider Electric, WEG, Delta, entre outros.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer>
         &copy; 2025 AUTSISTEM - ENGENHARIA ELÉTRICA E AUTOMAÇÃO INDUSTRIAL | CURITIBA - PR
     </footer>
 
-    <a href="https://wa.me/5541999781985" class="whatsapp-btn" target="_blank" rel="noopener noreferrer">
+    <a href="https://wa.me/5541999781985" class="whatsapp-btn" target="_blank" rel="noopener noreferrer" aria-label="Atendimento via WhatsApp AUTSISTEM">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="30" alt="WhatsApp">
     </a>
 
     <script>
-        // MENU MOBILE
         const btnMobile = document.getElementById('mobile-btn');
         const nav = document.getElementById('nav-list');
 
@@ -417,7 +526,6 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             link.addEventListener('click', () => nav.classList.remove('active'));
         });
 
-        // ACCORDION + IMAGE CHANGE
         const serviceImage = document.getElementById('service-image');
         document.querySelectorAll('.accordion-header').forEach(header => {
             header.addEventListener('click', () => {
@@ -446,6 +554,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     }
                 } else {
                     content.style.maxHeight = null;
+                }
+            });
+        });
+
+        /* SCRIPT PARA ABRIR/FECHAR A SEÇÃO FAQ */
+        document.querySelectorAll('.faq-header').forEach(faqHeader => {
+            faqHeader.addEventListener('click', () => {
+                const faqContent = faqHeader.nextElementSibling;
+
+                document.querySelectorAll('.faq-header').forEach(f => {
+                    if (f !== faqHeader && f.classList.contains('active')) {
+                        f.classList.remove('active');
+                        f.nextElementSibling.style.maxHeight = null;
+                    }
+                });
+
+                faqHeader.classList.toggle('active');
+                if (faqHeader.classList.contains('active')) {
+                    faqContent.style.maxHeight = faqContent.scrollHeight + 'px';
+                } else {
+                    faqContent.style.maxHeight = null;
                 }
             });
         });

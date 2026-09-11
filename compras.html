@@ -24,49 +24,134 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://www.autsistem.com.br/compras.html">
     <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://www.autsistem.com.br/og-image-compras.jpg">
 
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
 
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
-      "@type": "WebPage",
-      "name": "Compras Fácil - Peças Obsoletas",
-      "description": "Solução global em fornecimento de componentes industriais obsoletos e de difícil reposição.",
+      "@type": "Service",
+      "serviceType": "Fornecimento de Peças Industriais Obsoletas",
       "provider": {
-        "@type": "Organization",
-        "name": "Autsistem",
+        "@type": "LocalBusiness",
+        "name": "AUTSISTEM",
         "url": "https://www.autsistem.com.br"
       },
-      "offers": {
+      "areaServed": ["Curitiba", "Região Metropolitana de Curitiba", "Paraná", "Brasil"],
+      "description": "Trading company especializada em localizar e fornecer peças obsoletas e hard-to-find para automação industrial, garantindo a continuidade operacional de plantas industriais.",
+      "brand": [
+        { "@type": "Brand", "name": "Rockwell Automation" },
+        { "@type": "Brand", "name": "Siemens" },
+        { "@type": "Brand", "name": "Schneider Electric" },
+        { "@type": "Brand", "name": "ABB" },
+        { "@type": "Brand", "name": "Mitsubishi Electric" },
+        { "@type": "Brand", "name": "Omron" },
+        { "@type": "Brand", "name": "Fanuc" },
+        { "@type": "Brand", "name": "Sick" },
+        { "@type": "Brand", "name": "Balluff" },
+        { "@type": "Brand", "name": "Ifm Electronic" },
+        { "@type": "Brand", "name": "Keyence" },
+        { "@type": "Brand", "name": "Pepperl+Fuchs" }
+      ],
+      "hasOfferCatalog": {
         "@type": "OfferCatalog",
-        "name": "Catálogo de Peças",
+        "name": "Catálogo de Peças por Marca",
         "itemListElement": [
           {
-            "@type": "Product",
-            "category": "Rockwell Automation",
-            "description": "Peças e componentes Rockwell Automation, incluindo drives, controladores e módulos I/O."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Peças Rockwell Automation",
+              "description": "Drives PowerFlex e Kinetix, módulos de controle e segurança Allen-Bradley, switches Stratix, HMIs PanelView, entre outros."
+            }
           },
           {
-            "@type": "Product",
-            "category": "Siemens Automation",
-            "description": "Componentes Siemens para automação industrial, PLCs, drives e sistemas de controle."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Peças Siemens Automation",
+              "description": "Controladores SIMATIC, drives SINAMICS, painéis HMI e sistemas SCADA WinCC, inclusive linhas descontinuadas."
+            }
           },
           {
-            "@type": "Product",
-            "category": "Schneider Electric",
-            "description": "Soluções Schneider Electric em automação e controle, incluindo Altivar, Modicon e Lexium."
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Peças Schneider Electric",
+              "description": "Controladores Modicon, drives Altivar, servo drives Lexium e terminais HMI Magelis, inclusive versões obsoletas."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Sensores e Instrumentação Industrial",
+              "description": "Sensores fotoelétricos, indutivos, de pressão, fluxo, nível e visão artificial das marcas Sick, Balluff, Ifm Electronic, Keyence e Pepperl+Fuchs."
+            }
           }
         ]
       }
     }
     </script>
 
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.autsistem.com.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Compras Fácil", "item": "https://www.autsistem.com.br/compras.html" }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Como a Autsistem consegue localizar peças obsoletas ou fora de linha?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Atuamos como uma trading company conectada a parceiros globais, distribuidores internacionais e estoques estratégicos ao redor do mundo para localizar componentes descontinuados pelos fabricantes."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "As peças fornecidas possuem garantia de funcionamento?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, todos os componentes e equipamentos fornecidos pela Autsistem passam por inspeção técnica rigorosa e contam com garantia comercial."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é o prazo médio de entrega para itens importados ou raros?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O prazo varia de acordo com a localização do componente e a modalidade de frete escolhida. Oferecemos opções de envio emergencial para situações de linha parada."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Vocês atendem solicitações em todo o Brasil?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, atendemos e enviamos componentes para indústrias em todo o território nacional."
+          }
+        }
+      ]
+    }
+    </script>
+
     <style>
         :root {
-            --accent: #00E5FF; /* Ciano Elétrico */
-            --dark: #111111;   /* Preto Industrial */
-            --gray: #F4F4F4;   /* Cinza de Fundo */
+            --accent: #00E5FF;
+            --dark: #111111;
+            --gray: #F4F4F4;
             --border: #E0E0E0;
         }
 
@@ -80,7 +165,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             overflow-x: hidden;
         }
 
-        /* --- HEADER --- */
         header {
             background: var(--dark);
             padding: 20px 0;
@@ -135,7 +219,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             border-radius: 4px;
         }
 
-        /* Botão Mobile */
         .mobile-menu-icon {
             display: none;
             flex-direction: column;
@@ -155,7 +238,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             transition: 0.3s;
         }
 
-        /* --- HERO --- */
         .hero {
             background: var(--dark);
             color: #fff;
@@ -173,7 +255,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .hero h1 span { color: var(--accent); }
         .hero p { font-size: 0.96rem; max-width: 700px; margin: 25px 0; opacity: 0.8; }
 
-        /* Seção de Download do Catálogo */
         .download-catalog-bar {
             background: var(--gray);
             padding: 30px 0;
@@ -198,7 +279,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             color: var(--dark);
         }
 
-        /* --- GRID PRINCIPAL --- */
         .main-grid {
             width: 90%; max-width: 1200px;
             margin: 80px auto;
@@ -207,7 +287,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             gap: 60px;
         }
 
-        /* --- ACCORDION PREMIUM --- */
         .accordion-item { border-bottom: 1px solid var(--border); }
         .accordion-header {
             padding: 25px 0;
@@ -231,7 +310,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
         .accordion-content p { margin: 8px 0; padding-left: 15px; border-left: 2px solid var(--accent); }
 
-        /* --- IMAGE BOX --- */
         .image-box { position: sticky; top: 120px; text-align: center; }
         .image-box img {
             width: 100%;
@@ -257,7 +335,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
         .nav-btn:hover { background: var(--accent); color: var(--dark); }
 
-        /* --- NOVA SEÇÃO IMAGEM/TEXTO (TIPO PROVOST) --- */
         .shelving-info {
             width: 90%;
             max-width: 1200px;
@@ -299,7 +376,50 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             line-height: 1.6;
         }
 
-        /* --- FORMULÁRIO DE IMPACTO --- */
+        /* ESTILOS DA SEÇÃO DE FAQ EXPANDÍVEL (IGUAL TEST 1) */
+        .faq-section {
+            width: 90%;
+            max-width: 1200px;
+            margin: 100px auto;
+        }
+        .faq-section h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 10px;
+        }
+        .faq-header {
+            padding: 20px 0;
+            cursor: pointer;
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+        .faq-header:hover { color: var(--accent); }
+        .faq-header::after { content: '+'; color: var(--accent); font-size: 1.5rem; }
+        .faq-header.active::after { content: '−'; }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            font-size: 0.85rem;
+            color: #666;
+        }
+        .faq-content p {
+            margin: 10px 0 20px 0;
+            padding-left: 15px;
+            border-left: 2px solid var(--accent);
+        }
+
         .form-section {
             background: var(--gray);
             padding: 80px 0;
@@ -332,7 +452,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         }
         .submit-btn:hover { background: var(--accent); color: var(--dark); }
 
-        /* --- WHATSAPP --- */
         .whatsapp {
             position: fixed; bottom: 30px; right: 30px;
             background: #25D366; width: 60px; height: 60px; border-radius: 50%;
@@ -346,7 +465,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
         footer { background: var(--dark); color: #555; padding: 40px 0; text-align: center; font-size: 9.6px; }
 
-        /* --- RESPONSIVIDADE --- */
         @media (max-width: 1024px) {
             .mobile-menu-icon { display: flex; }
 
@@ -372,7 +490,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             .hero h1 { font-size: 2.2rem; }
             .image-box { position: relative; top: 0; margin-top: 40px; }
             
-            /* Ajuste shelving responsivo */
             .shelving-info { flex-direction: column; }
             .shelving-img, .shelving-card { width: 100%; position: relative; border-radius: 0; }
             .shelving-card { box-shadow: none; padding: 20px 0; }
@@ -393,7 +510,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container">
             <a href="index.html" class="logo">AUTSISTEM</a>
             
-            <button class="mobile-menu-icon" id="mobile-btn" aria-label="Menu">
+            <button class="mobile-menu-icon" id="mobile-btn" aria-label="Abrir Menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -404,7 +521,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <li><a href="index.html" class="btn-home-nav">Home</a></li>
                     <li><a href="manutencao.html">Manutenção</a></li>
                     <li><a href="industria.html">Indústria 4.0</a></li>
-                    <li><a href="pdf/catalogo-autsistem.pdf.xlsx" class="btn-download-nav" download>Baixar Catálogo</a></li>
+                    <li><a href="catalogo/catalogo-autsistem.xlsx" class="btn-download-nav" download>Baixar Catálogo</a></li>
                 </ul>
             </nav>
         </div>
@@ -420,9 +537,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <section class="download-catalog-bar">
         <div class="container">
-            <a href="pdf/catalogo-autsistem.pdf.xlsx" class="btn-pdf" download>
+            <a href="catalogo/catalogo-autsistem.xlsx" class="btn-pdf" download>
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
-                Baixar Catálogo de Peças (PDF/XLSX)
+                Baixar Catálogo de Peças (Excel)
             </a>
         </div>
     </section>
@@ -545,9 +662,9 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="image-box">
             <img id="feature-image" src="https://plcinstock.com/wp-content/uploads/2023/03/1756-EN2F.jpg" alt="Módulo de comunicação industrial" loading="lazy">
             <div class="image-nav">
-                <button class="nav-btn" onclick="prevImg()"><</button>
+                <button class="nav-btn" onclick="prevImg()">&lt;</button>
                 <span id="img-count" style="font-weight: bold; padding-top: 10px; font-size: 0.8rem;">1/2</span>
-                <button class="nav-btn" onclick="nextImg()">></button>
+                <button class="nav-btn" onclick="nextImg()">&gt;</button>
             </div>
         </div>
     </main>
@@ -561,8 +678,42 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="shelving-card">
             <h2>Inteligência em fornecimento de itens obsoletos</h2>
             <p>
-                Estoque estratégico de peças dedicadas para reposição industrial , nossa rede global de fornecedores nos permite encontrar o que o mercado convencional já descontinuou garanatindo assim a vida util do seu equipamente. 
+                Estoque estratégico de peças dedicadas para reposição industrial. Nossa rede global de fornecedores nos permite encontrar o que o mercado convencional já descontinuou, garantindo assim a vida útil do seu equipamento.
             </p>
+        </div>
+    </section>
+
+    <!-- SEÇÃO DE PERGUNTAS FREQUENTES (FAQ EXPANDÍVEL) -->
+    <section class="faq-section">
+        <h2>Perguntas Frequentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-header">Como a Autsistem consegue localizar peças obsoletas ou fora de linha?</div>
+                <div class="faq-content">
+                    <p>Atuamos como uma trading company conectada a parceiros globais, distribuidores internacionais e estoques estratégicos ao redor do mundo para localizar componentes descontinuados pelos fabricantes.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">As peças fornecidas possuem garantia de funcionamento?</div>
+                <div class="faq-content">
+                    <p>Sim, todos os componentes e equipamentos fornecidos pela Autsistem passam por inspeção técnica rigorosa e contam com garantia comercial.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Qual é o prazo médio de entrega para itens importados ou raros?</div>
+                <div class="faq-content">
+                    <p>O prazo varia de acordo com a localização do componente e a modalidade de frete escolhida. Oferecemos opções de envio emergencial para situações de linha parada.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Vocês atendem solicitações em todo o Brasil?</div>
+                <div class="faq-content">
+                    <p>Sim, atendemos e enviamos componentes para indústrias em todo o território nacional.</p>
+                </div>
+            </div>
         </div>
     </section>
 
@@ -611,12 +762,11 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
     <footer>&copy; 2025 AUTSISTEM | SOLUÇÕES GLOBAIS EM COMPONENTES INDUSTRIAIS</footer>
 
-    <a href="https://wa.me/5541999781985" class="whatsapp" target="_blank" rel="noopener noreferrer">
+    <a href="https://wa.me/5541999781985" class="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Atendimento via WhatsApp AUTSISTEM">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="30" alt="WhatsApp Autsistem">
     </a>
 
     <script>
-        // Scripts mantidos sem alteração para não quebrar funcionalidades
         const btnMobile = document.getElementById('mobile-btn');
         const nav = document.getElementById('nav-menu');
 
@@ -678,6 +828,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
 
         function nextImg() { imgIdx = (imgIdx + 1) % currentImages.length; updateView(); }
         function prevImg() { imgIdx = (imgIdx - 1 + currentImages.length) % currentImages.length; updateView(); }
+
+        /* SCRIPT PARA ABRIR/FECHAR A SEÇÃO FAQ */
+        document.querySelectorAll('.faq-header').forEach(faqHeader => {
+            faqHeader.addEventListener('click', () => {
+                const faqContent = faqHeader.nextElementSibling;
+
+                document.querySelectorAll('.faq-header').forEach(f => {
+                    if (f !== faqHeader && f.classList.contains('active')) {
+                        f.classList.remove('active');
+                        f.nextElementSibling.style.maxHeight = null;
+                    }
+                });
+
+                faqHeader.classList.toggle('active');
+                if (faqHeader.classList.contains('active')) {
+                    faqContent.style.maxHeight = faqContent.scrollHeight + 'px';
+                } else {
+                    faqContent.style.maxHeight = null;
+                }
+            });
+        });
     </script>
 </body>
 </html>

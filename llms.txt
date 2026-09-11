@@ -1,0 +1,17 @@
+# AUTSISTEM
+
+> Empresa de automação industrial em Curitiba/PR, especializada em manutenção industrial, sistemas AGV para logística interna e gestão de compras de peças obsoletas para a indústria.
+
+## Serviços
+- [Manutenção Industrial](https://www.autsistem.com.br/manutencao.html): Reparos elétricos, automação, retrofit e modernização de painéis elétricos, montagem de painéis elétricos industriais, manutenção de máquinas industriais e desenvolvimento de projetos dedicados (incluindo diagnóstico de chillers), com foco em zero downtime.
+- [Sistemas AGV / Indústria 4.0](https://www.autsistem.com.br/industria.html): Veículos guiados autônomos (AGVs) para logística interna, com venda, locação e kit plug-and-play, integração para Indústria 4.0.
+- [Gestão de Compras / Peças Obsoletas](https://www.autsistem.com.br/compras.html): Trading company especializada em peças obsoletas e "hard-to-find" para automação industrial, com atendimento às marcas Rockwell Automation, Siemens, Schneider Electric, ABB, Mitsubishi Electric, Omron, Fanuc, Sick, Balluff, Ifm Electronic, Keyence e Pepperl+Fuchs.
+
+## Contato
+- Telefone/WhatsApp: +55 41 99978-1985
+- E-mail: contato@autsistem.com.br
+- Endereço: Curitiba - PR, atendimento em toda região metropolitana
+- Horário: Segunda a Sexta, 08:00 às 18:00
+
+## Sobre
+AUTSISTEM atende indústrias na região metropolitana de Curitiba e Paraná, oferecendo soluções completas para automação, manutenção e logística industrial.

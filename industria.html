@@ -1,5 +1,3 @@
-
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
@@ -18,8 +16,105 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
 
     <meta name="description" content="Soluções em Indústria 4.0 com AGV logístico (venda e locação), automação industrial e sistemas inteligentes.">
     <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://www.autsistem.com.br/industria.html">
+
+    <meta property="og:title" content="Indústria 4.0 | AGV Logístico e Automação Industrial - AUTSISTEM">
+    <meta property="og:description" content="AGVs logísticos nacionais com venda, locação e kit plug-and-play para Indústria 4.0.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://www.autsistem.com.br/industria.html">
+    <meta property="og:locale" content="pt_BR">
+    <meta property="og:image" content="https://www.autsistem.com.br/og-image-industria.jpg">
 
     <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@700&family=Montserrat:wght@300;400;700&display=swap" rel="stylesheet">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Service",
+      "serviceType": "Sistemas AGV - Veículos Guiados Autônomos",
+      "provider": {
+        "@type": "LocalBusiness",
+        "name": "AUTSISTEM",
+        "url": "https://www.autsistem.com.br"
+      },
+      "areaServed": ["Curitiba", "Região Metropolitana de Curitiba", "Paraná", "Brasil"],
+      "description": "AGVs logísticos desenvolvidos nacionalmente para movimentação de materiais industriais, com opções de venda, locação e kit plug-and-play. AGV Híbrido com capacidade de arraste até 2000kg, velocidade de 3km/h, acoplamento automático, direção guiada magnética e comunicação via protocolo VDA 5050.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Soluções AGV",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "AGV Híbrido",
+              "description": "AGV modular para movimentação industrial, capacidade de arraste de 2000kg, velocidade de 3km/h, acoplamento automático, direção guiada magnética, protocolo VDA 5050, resistência térmica de -20°C a +50°C."
+            }
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Product",
+              "name": "Kit AGV Plug and Play",
+              "description": "Kit de montagem AGV dedicado, robusto, de baixo custo e montagem simples, com suporte técnico incluso."
+            }
+          }
+        ]
+      }
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://www.autsistem.com.br/" },
+        { "@type": "ListItem", "position": 2, "name": "Indústria 4.0", "item": "https://www.autsistem.com.br/industria.html" }
+      ]
+    }
+    </script>
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Quais são as modalidades de contratação dos AGVs da Autsistem?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Oferecemos opções flexíveis de aquisição, incluindo venda direta de AGVs personalizados, locação comercial (RaaS - Robots as a Service) com suporte técnico incluso e o fornecimento de Kits AGV Plug and Play para montagem e integração própria."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Qual é a capacidade de carga e velocidade do AGV Híbrido?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "O AGV Híbrido possui capacidade de arraste de até 2.000 kg, opera em velocidade contínua de até 3 km/h e conta com sistema de acoplamento automático e navegação magnética de alta precisão."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Os AGVs da Autsistem são compatíveis com sistemas ERP e WMS do cliente?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, nossos veículos operam sob o padrão de comunicação aberto protocolo VDA 5050, permitindo fácil integração com sistemas de gestão industrial (MES, WMS, ERP) e frotas multimarcas."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "O Kit AGV Plug and Play exige infraestrutura complexa para instalação?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não, o Kit AGV Plug and Play foi desenvolvido para uma montagem simples, rápida e de baixo custo, contando com suporte técnico dedicado da nossa equipe para colocação em funcionamento na sua planta."
+          }
+        }
+      ]
+    }
+    </script>
 
     <style>
         :root {
@@ -27,6 +122,7 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             --dark: #111111;
             --gray: #F4F4F4;
             --text: #333333;
+            --border: #E0E0E0;
         }
         * { box-sizing: border-box; }
         body {
@@ -39,7 +135,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             overflow-x: hidden;
         }
 
-        /* --- HEADER --- */
         header {
             background: var(--dark);
             padding: 20px 0;
@@ -77,7 +172,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
         .btn-home-nav { background: var(--accent); color: var(--dark) !important; padding: 8px 15px; border-radius: 4px; }
         nav a:hover { color: var(--accent); }
 
-        /* Botão Mobile */
         .mobile-menu-icon {
             display: none;
             flex-direction: column;
@@ -97,7 +191,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             transition: 0.3s;
         }
 
-        /* --- HERO --- */
         .hero {
             background: var(--dark);
             color: #fff;
@@ -126,7 +219,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             font-weight: 300;
         }
 
-        /* --- GRID SECTIONS --- */
         .about-grid-section {
             padding: 120px 0;
             width: 90%;
@@ -257,10 +349,53 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             border-radius: 25px;
             box-shadow: 0 20px 40px rgba(0,0,0,0.15);
         }
-        /* Ajuste para o vídeo ocupar todo o espaço do box */
         .product-video-box video {
             position: absolute;
             top: 0; left: 0; width: 100%; height: 100%; border: 0; object-fit: cover;
+        }
+
+        /* ESTILOS DA SEÇÃO DE FAQ EXPANDÍVEL (IGUAL TEST 1) */
+        .faq-section {
+            width: 90%;
+            max-width: 1200px;
+            margin: 100px auto;
+        }
+        .faq-section h2 {
+            font-family: 'Oswald', sans-serif;
+            font-size: 2rem;
+            text-align: center;
+            margin-bottom: 40px;
+            text-transform: uppercase;
+        }
+        .faq-item {
+            border-bottom: 1px solid var(--border);
+            margin-bottom: 10px;
+        }
+        .faq-header {
+            padding: 20px 0;
+            cursor: pointer;
+            font-family: 'Oswald', sans-serif;
+            font-size: 1.1rem;
+            text-transform: uppercase;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            transition: 0.3s;
+        }
+        .faq-header:hover { color: var(--accent); }
+        .faq-header::after { content: '+'; color: var(--accent); font-size: 1.5rem; }
+        .faq-header.active::after { content: '−'; }
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.4s ease;
+            font-size: 0.85rem;
+            color: #666;
+        }
+        .faq-content p {
+            margin: 10px 0 20px 0;
+            padding-left: 15px;
+            border-left: 2px solid var(--accent);
         }
 
         .whatsapp-float {
@@ -277,6 +412,10 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             z-index: 1001;
             transition: transform 0.3s ease;
         }
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
         footer {
             background: var(--dark);
             color: #666;
@@ -287,7 +426,6 @@ j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
             text-transform: uppercase;
         }
 
-        /* --- RESPONSIVIDADE --- */
         @media (max-width: 1000px) {
             .mobile-menu-icon { display: flex; }
             nav {
@@ -332,7 +470,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         <div class="container">
             <a href="index.html" class="logo">AUTSISTEM</a>
             
-            <button class="mobile-menu-icon" id="mobile-btn" aria-label="Menu">
+            <button class="mobile-menu-icon" id="mobile-btn" aria-label="Abrir Menu">
                 <span></span>
                 <span></span>
                 <span></span>
@@ -343,6 +481,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <li><a href="index.html" class="btn-home-nav">Home</a></li>
                     <li><a href="manutencao.html">Manutenção</a></li>
                     <li><a href="compras.html">Compras Fácil</a></li>
+                    <li><a href="index.html#contato">Contato</a></li>
                 </ul>
             </nav>
         </div>
@@ -363,7 +502,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <p>Dedicado, Locação, Kit Pronto</p>
             </div>
             <div class="img-card img-vertical">
-                <img src="img/agv-kit2.png" alt="AGV Híbrido Logistico" loading="lazy">
+                <img src="img/agv-kit2.png" alt="AGV Híbrido Logístico" loading="lazy">
             </div>
             <div class="img-card">
                 <img src="img/agv-kit.png" alt="AGV KIT Autsistem" loading="lazy">
@@ -385,7 +524,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <span class="sub-label">Tecnologia em Movimento</span>
                 <h2>VENDAS & LOCAÇÃO</h2>
                 <p>
-                    Ampla gama de veiculos guiados atendendo a  necessidade de cada operação. Trabalhamos com venda e locação de AGV logístico industrial, com foco em melhor custo-benefício.
+                    Ampla gama de veículos guiados atendendo à necessidade de cada operação. Trabalhamos com venda e locação de AGV logístico industrial, com foco no melhor custo-benefício.
                 </p>
                 <ul style="list-style: none; padding: 0; font-weight: 700; color: var(--dark); text-align: left; font-size: 0.88rem;">
                     <li>● Carregamento Manual / Automático</li>
@@ -407,7 +546,7 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                     <h2 style="font-size: 3.2rem;">AGV <span>Híbrido</span></h2>
                 </div>
                 <p style="color: #666; font-size: 0.88rem;">
-                    AGV desenvolvido para uma montadora de maquinas agricolas, design modular que garante máxima estabilidade e precisão capacidade de arraste e 2000Kg , velocidade de 3km com ssitema de acoplamento automatico e direção guiada magnetica.
+                    AGV desenvolvido para uma montadora de máquinas agrícolas, com design modular que garante máxima estabilidade e precisão, capacidade de arraste de 2000kg, velocidade de 3km/h, sistema de acoplamento automático e direção guiada magnética.
                 </p>
 
                 <div class="specs-grid">
@@ -423,8 +562,8 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             </div>
 
             <div class="product-video-box">
-                <video controls loading="lazy">
-                    <source src="C:\Users\AVILAAndre\OneDrive - Horse\Área de Trabalho\SITE02\video\video agv funcionamento.mp4" type="video/mp4">
+                <video controls>
+                    <source src="video/agv-funcionamento.mp4" type="video/mp4">
                     Seu navegador não suporta o elemento de vídeo.
                 </video>
             </div>
@@ -437,13 +576,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
                 <span class="sub-label">Kit MONTAGEM AGV</span>
                 <h2 style="font-size: 4rem; margin-bottom: 20px;">PLUG AND PLAY</h2>
                 <p style="max-width: 520px; color: #555; margin-bottom: 30px;">
-                    Fornecemos Kit plug and play dedicados e com a possibilidade de projetos dedicados.
-                    Sistema desenvolvido especialmente para empresa que necessitam algo robusto de baixo custo e montagem simples .
+                    Fornecemos kits plug and play dedicados e desenvolvemos projetos personalizados. Sistema projetado especialmente para empresas que necessitam de um equipamento robusto, de baixo custo e montagem simples.
                 </p>
                 <ul style="list-style: none; padding: 0; font-weight: 700; color: var(--dark); text-align: left; font-size: 1rem; line-height: 2.2;">
-                    <li style="display: flex; align-items: center; gap: 10px;">● Suporte Tecnico Montagem </li>
+                    <li style="display: flex; align-items: center; gap: 10px;">● Suporte Técnico na Montagem</li>
                     <li style="display: flex; align-items: center; gap: 10px;">● Melhor custo-benefício do mercado</li>
-                    <li style="display: flex; align-items: center; gap: 10px;">● Plug And Play </li>
+                    <li style="display: flex; align-items: center; gap: 10px;">● Plug And Play</li>
                 </ul>
             </div>
             
@@ -456,16 +594,49 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         </div>
     </section>
 
+    <!-- SEÇÃO DE PERGUNTAS FREQUENTES (FAQ EXPANDÍVEL) -->
+    <section class="faq-section">
+        <h2>Perguntas Frequentes</h2>
+        <div class="faq-container">
+            <div class="faq-item">
+                <div class="faq-header">Quais são as modalidades de contratação dos AGVs da Autsistem?</div>
+                <div class="faq-content">
+                    <p>Oferecemos opções flexíveis de aquisição, incluindo venda direta de AGVs personalizados, locação comercial (RaaS - Robots as a Service) com suporte técnico incluso e o fornecimento de Kits AGV Plug and Play para montagem e integração própria.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Qual é a capacidade de carga e velocidade do AGV Híbrido?</div>
+                <div class="faq-content">
+                    <p>O AGV Híbrido possui capacidade de arraste de até 2.000 kg, opera em velocidade contínua de até 3 km/h e conta com sistema de acoplamento automático e navegação magnética de alta precisão.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">Os AGVs da Autsistem são compatíveis com sistemas ERP e WMS do cliente?</div>
+                <div class="faq-content">
+                    <p>Sim, nossos veículos operam sob o padrão de comunicação aberto protocolo VDA 5050, permitindo fácil integração com sistemas de gestão industrial (MES, WMS, ERP) e frotas multimarcas.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <div class="faq-header">O Kit AGV Plug and Play exige infraestrutura complexa para instalação?</div>
+                <div class="faq-content">
+                    <p>Não, o Kit AGV Plug and Play foi desenvolvido para uma montagem simples, rápida e de baixo custo, contando com suporte técnico dedicado da nossa equipe para colocação em funcionamento na sua planta.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
     <footer>
         &copy; 2025 AUTSISTEM - SOLUÇÕES INDUSTRIAIS AVANÇADAS | CURITIBA - PR
     </footer>
 
-    <a href="https://wa.me/5541999781985" class="whatsapp-float" target="_blank" rel="noopener noreferrer">
+    <a href="https://wa.me/5541999781985" class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Atendimento via WhatsApp AUTSISTEM">
         <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="30" alt="WhatsApp">
     </a>
 
     <script>
-        // Menu Mobile Lógica
         const btnMobile = document.getElementById('mobile-btn');
         const nav = document.getElementById('nav-menu');
 
@@ -473,14 +644,12 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
             nav.classList.toggle('active');
         });
 
-        // Fecha o menu ao clicar em links
         nav.querySelectorAll('a').forEach(link => {
             link.addEventListener('click', () => {
                 nav.classList.remove('active');
             });
         });
 
-        // Lógica de Troca de Imagens do AGV
         const imagensAgv = [
             "img/agv-hibrido.png",
             "img/agv-hibrido2.png",
@@ -505,7 +674,27 @@ height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
         }
 
         setInterval(alternarImagem, 3000);
-    </script>
 
+        /* SCRIPT PARA ABRIR/FECHAR A SEÇÃO FAQ */
+        document.querySelectorAll('.faq-header').forEach(faqHeader => {
+            faqHeader.addEventListener('click', () => {
+                const faqContent = faqHeader.nextElementSibling;
+
+                document.querySelectorAll('.faq-header').forEach(f => {
+                    if (f !== faqHeader && f.classList.contains('active')) {
+                        f.classList.remove('active');
+                        f.nextElementSibling.style.maxHeight = null;
+                    }
+                });
+
+                faqHeader.classList.toggle('active');
+                if (faqHeader.classList.contains('active')) {
+                    faqContent.style.maxHeight = faqContent.scrollHeight + 'px';
+                } else {
+                    faqContent.style.maxHeight = null;
+                }
+            });
+        });
+    </script>
 </body>
 </html>
